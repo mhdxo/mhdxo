@@ -14,10 +14,6 @@ University student focusing on web development. I build small projects to practi
 - React (next step)
 - Python basics
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
 ## Contact
 
-- Email: [mahdiarvandi99@gmail.com](mailto:mahdiarvandi99@gmail.com)
+- Email : [mahdiarvandi99@gmail.com](mailto:mahdiarvandi99@gmail.com)
