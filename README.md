@@ -11,7 +11,8 @@ University student focusing on web development. I build small projects to practi
 ## Currently Learning
 
 - JavaScript (ES6+ and core language mechanics)
-- React (next step)
+- Linux command line
+- Git and Github
 - Python basics
 
 ## Contact
